@@ -12,10 +12,11 @@ const projects = [
   {
     number: "02",
     name: "Dish Scanner",
-    status: "In development",
+    status: "Live project",
     description:
       "A QR-code-based nutrition scanner built to retrieve nutritional information and support calorie tracking through a React interface and backend REST APIs.",
     stack: ["React", "Node.js", "Express.js", "MongoDB"],
+    demo: "https://dish-scanner-v1.pages.dev/",
     repo: "https://github.com/Siddhesh-Kolambekar/Dish-Scanner",
   },
   {
